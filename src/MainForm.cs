@@ -302,8 +302,8 @@ namespace GammaPanelX
             grpProfiles.Controls.Add(cboProfiles);
 
             btnApplyProfile = NewButton("Apply", 222, 29, 64, 27, delegate { ApplySelectedProfile(); });
-            btnSaveProfile = NewButton("Save current", 292, 29, 84, 27, delegate { SaveToSelectedProfile(); });
-            btnSaveAsProfile = NewButton("Save as…", 382, 29, 84, 27, delegate { SaveProfileAs(); });
+            btnSaveProfile = NewButton("Save", 292, 29, 84, 27, delegate { SaveToSelectedProfile(); });
+            btnSaveAsProfile = NewButton("Save as", 382, 29, 84, 27, delegate { SaveProfileAs(); });
             btnDeleteProfile = NewButton("Delete", 472, 29, 64, 27, delegate { DeleteSelectedProfile(); });
             grpProfiles.Controls.Add(btnApplyProfile);
             grpProfiles.Controls.Add(btnSaveProfile);
